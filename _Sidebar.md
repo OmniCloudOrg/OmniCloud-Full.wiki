@@ -1,12 +1,12 @@
-# Wiki Index
+# Wiki
 
-## Notes
+## 📝 Notes
 
-  - **CLI**
-  - **administration**
-  - **integration**
-  - **networking**
-  - **storage**
-  - **usage**
-  - [OmniCloud Platform - Development Notes](omnicloud-platform-development-notes)
+- ⌨️ **CLI**
+- 🔧 **administration**
+- 🔌 **integration**
+- 🌐 **networking**
+- 💾 **storage**
+- 📁 **usage**
+- 📄 [OmniCloud Platform - Development Notes](omnicloud-platform-development-notes)
 

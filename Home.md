@@ -1,8 +1,18 @@
 # Wiki Index
 
-*Generated from 22 markdown files across 1 directories*
+*Generated from 44 markdown files across 1 directories*
+
+## Table of Contents
+
+| Category | Description |
+|:---------|:------------|
+| **[Notes](#notes)** | Documentation from the `Notes` directory |
+
+---
 
 ## Notes
+
+## Important Notice
 
   - **CLI**
     - **commands**
