@@ -1,7 +1,5 @@
 # Wiki Index
 
-[Custom Styling](custom-styling)
-
 *Generated from 22 markdown files across 1 directories*
 
 | Category | Description |
